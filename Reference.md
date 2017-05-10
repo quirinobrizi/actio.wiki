@@ -1,2 +1,2 @@
 - [BPMN 2.0](bpmn-20)
-- [REST API](rest-api)
+- [REST API](rest-apis)
